@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Mustafa Youssef</h1>
 <p align="center">
-  <a href="https://github.com/mustafasabahy/vetto"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=0969DA&center=true&vCenter=true&width=640&lines=QA+Automation+Engineer+in+Germany;I+build+the+tools+that+find+the+bugs;Found+a+bug+in+SAP%27s+UI5+MCP+server;Building+Vetto%2C+a+QA+tool+for+MCP+servers" alt="QA Automation Engineer in Germany. I build the tools that find the bugs."></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=4000&pause=1800&color=57606A&center=true&vCenter=true&width=600&lines=QA+Automation+Engineer+in+Germany;I+build+the+tools+that+find+the+bugs;Found+a+bug+in+SAP%27s+UI5+MCP+server;5%2B+years+testing+web%2C+mobile+and+APIs" alt="QA Automation Engineer in Germany. I build the tools that find the bugs.">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/youssefdev"><img src="https://img.shields.io/badge/LinkedIn-youssefdev-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Youssef.dev26@gmail.com"><img src="https://img.shields.io/badge/Email-Youssef.dev26%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-QA%20Automation%20roles%20in%20Germany-2EA44F?style=flat" alt="Open to work">
+  <a href="https://github.com/mustafasabahy/mustafasabahy/blob/main/Mustafa-Youssef-CV-QA-EN.pdf"><img src="https://img.shields.io/badge/CV-Download%20PDF-24292F?style=flat&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
   <img src="https://img.shields.io/badge/Deutsch-B2-FFCE00?style=flat" alt="German B2">
 </p>
 
