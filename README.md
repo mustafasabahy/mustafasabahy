@@ -83,6 +83,3 @@ Today I focus on two things: **test automation** with Playwright and TypeScript,
 - 3rd place, Hult Prize hackathon, British University in Egypt (2019).
 - Languages: Arabic (native), English (fluent), German (B2).
 
----
-
-<p align="center"><b>Looking for a QA Automation Engineer in Germany?</b> Let's talk on <a href="https://www.linkedin.com/in/youssefdev">LinkedIn</a> or by <a href="mailto:Youssef.dev26@gmail.com">email</a>.</p>
