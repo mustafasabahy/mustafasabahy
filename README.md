@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Mustafa Youssef</h1>
-<h3 align="center">QA Automation Engineer · Germany · I build the tools that find the bugs</h3>
+<p align="center">
+  <a href="https://github.com/mustafasabahy/vetto"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=0969DA&center=true&vCenter=true&width=640&lines=QA+Automation+Engineer+in+Germany;I+build+the+tools+that+find+the+bugs;Found+a+bug+in+SAP%27s+UI5+MCP+server;Building+Vetto%2C+a+QA+tool+for+MCP+servers" alt="QA Automation Engineer in Germany. I build the tools that find the bugs."></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/youssefdev"><img src="https://img.shields.io/badge/LinkedIn-youssefdev-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -14,6 +16,11 @@ I have spent 5+ years making sure software works before users find out it doesn'
 
 Today I focus on two things: **test automation** with Playwright and TypeScript, and **testing AI agents and MCP servers**, a new field where good testing practice is still being written.
 
+## Currently working on
+
+- 🔨 **[Vetto](https://github.com/mustafasabahy/vetto)**: pairwise and decision-table test generation, and the first PyPI release. Progress is public in the [roadmap](https://github.com/mustafasabahy/vetto/blob/main/ROADMAP.md).
+- 🎓 Testing AI agents: honesty, prompt injection and tool-call safety.
+
 ## Highlights
 
 - 🐞 **Found a bug in SAP's UI5 MCP server.** Valid app manifests were rejected for 18 UI5 releases, including 1.120 LTS. SAP confirmed it and opened an upstream issue to fix it. ([UI5/mcp-server#489](https://github.com/UI5/mcp-server/issues/489), [UI5/manifest#65](https://github.com/UI5/manifest/issues/65))
@@ -26,7 +33,7 @@ Today I focus on two things: **test automation** with Playwright and TypeScript,
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**vetto**](https://github.com/mustafasabahy/vetto) | QA exam for MCP servers and AI agents. Generates tests from tool schemas, finds crashes, wrong errors, broken contracts and validators that disagree with their own ecosystem. | Python · MCP · pytest · GitHub Actions |
+| [**vetto**](https://github.com/mustafasabahy/vetto)<br>[![CI](https://github.com/mustafasabahy/vetto/actions/workflows/ci.yml/badge.svg)](https://github.com/mustafasabahy/vetto/actions/workflows/ci.yml) | QA exam for MCP servers and AI agents. Generates tests from tool schemas, finds crashes, wrong errors, broken contracts and validators that disagree with their own ecosystem. | Python · MCP · pytest · GitHub Actions |
 | [**playwright-qa-automation**](https://github.com/mustafasabahy/playwright-qa-automation) | End-to-end tests for a server-rendered PHP platform. Network-first test design, production-safe runs, CI quality gates. | Playwright · TypeScript |
 | [**hr-operations-ai-agent-quality-evaluations**](https://github.com/mustafasabahy/hr-operations-ai-agent-quality-evaluations) | HR operations AI agent with automated quality evaluations scored by an LLM judge. | Python · FastAPI · LangGraph · DeepEval |
 | [**agentqa-copilot**](https://github.com/mustafasabahy/agentqa-copilot) | Local QA workspace for AI agents: contract-based tests, approval before execution, evidence checks, coverage and regression reports. | Python |
@@ -83,3 +90,9 @@ Today I focus on two things: **test automation** with Playwright and TypeScript,
 - 3rd place, Hult Prize hackathon, British University in Egypt (2019).
 - Languages: Arabic (native), English (fluent), German (B2).
 
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafasabahy/mustafasabahy/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/mustafasabahy/mustafasabahy/output/github-contribution-grid-snake.svg">
+</picture>
