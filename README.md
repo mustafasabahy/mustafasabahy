@@ -18,7 +18,7 @@ Today I focus on two things: **test automation** with Playwright and TypeScript,
 
 ## Currently working on
 
-- 🔨 **[Vetto](https://github.com/mustafasabahy/vetto)**: pairwise and decision-table test generation, and the first PyPI release. Progress is public in the [roadmap](https://github.com/mustafasabahy/vetto/blob/main/ROADMAP.md).
+- 🔨 **[Vetto](https://github.com/mustafasabahy/vetto)**: pairwise and decision-table test generation, and the first PyPI release.
 - 🎓 Testing AI agents: honesty, prompt injection and tool-call safety.
 
 ## Highlights
