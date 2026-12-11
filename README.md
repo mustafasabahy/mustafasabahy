@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Mustafa Youssef</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=4000&pause=1800&color=57606A&center=true&vCenter=true&width=600&lines=QA+Automation+Engineer+in+Germany;I+build+the+tools+that+find+the+bugs;Found+a+bug+in+SAP%27s+UI5+MCP+server;5%2B+years+testing+web%2C+mobile+and+APIs" alt="QA Automation Engineer in Germany. I build the tools that find the bugs.">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=4000&pause=1800&color=57606A&center=true&vCenter=true&width=600&lines=QA+Automation+Engineer+%C2%B7+5%2B+years;Found+a+bug+in+SAP%27s+tools.+SAP+confirmed+it.;Tested+products+used+by+millions;Built+Vetto%3A+it+writes+the+tests+for+you;Automation+that+saves+~100+hours+a+year" alt="QA Automation Engineer, 5+ years. Found a bug in SAP's tools that SAP confirmed.">
 </p>
 
 <p align="center">
