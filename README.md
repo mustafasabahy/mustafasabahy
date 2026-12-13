@@ -16,6 +16,22 @@ I have spent 5+ years making sure software works before users find out it doesn'
 
 Today I focus on two things: **test automation** with Playwright and TypeScript, and **testing AI agents and MCP servers**, a new field where good testing practice is still being written.
 
+## Open source contributions
+
+Bugs I found and reported in other people's projects, most of them with a fix PR. Each report has a minimal reproduction, the root cause and a test.
+
+| | Project | What I found | Links |
+|---|---|---|---|
+| <img src="https://github.com/SAP.png?size=40" width="20" height="20" alt="SAP"> | **SAP** UI5 MCP server | Valid manifests rejected for 14 of 42 supported versions, including UI5 1.120 LTS. Confirmed by SAP. | [issue](https://github.com/UI5/mcp-server/issues/489) |
+| <img src="https://github.com/SAP.png?size=40" width="20" height="20" alt="SAP"> | **SAP** MDK MCP server | Tool errors returned as normal results, and a missing folder path turns into `<cwd>/undefined`. | [issue](https://github.com/SAP/mdk-mcp-server/issues/192) |
+| <img src="https://github.com/microsoft.png?size=40" width="20" height="20" alt="microsoft"> | **Microsoft** Azure MCP server | The deploy architecture diagram splits a Function App into two nodes. | [issue](https://github.com/microsoft/mcp/issues/4461) · [PR](https://github.com/microsoft/mcp/pull/4462) |
+| <img src="https://github.com/akretion.png?size=40" width="20" height="20" alt="akretion"> | **Akretion** factur-x (e-invoicing) | CII invoices without delivery data fail schema validation. UBL parsing drops the seller tax number (BT-32). | [issue](https://github.com/akretion/factur-x/issues/110) · [PR](https://github.com/akretion/factur-x/pull/111) · [issue](https://github.com/akretion/factur-x/issues/108) · [PR](https://github.com/akretion/factur-x/pull/109) |
+| <img src="https://github.com/pretix.png?size=40" width="20" height="20" alt="pretix"> | **pretix** drafthorse (ZUGFeRD / XRechnung) | Parsing fails on any XML comment. The seller tax representative is written in the wrong position, so the invoice fails validation. | [issue](https://github.com/pretix/python-drafthorse/issues/123) · [PR](https://github.com/pretix/python-drafthorse/pull/125) · [issue](https://github.com/pretix/python-drafthorse/issues/124) · [PR](https://github.com/pretix/python-drafthorse/pull/126) |
+| <img src="https://github.com/nrwl.png?size=40" width="20" height="20" alt="nrwl"> | **Nx** Console MCP | `nx_docs` returns "HTTP Error 500" when no docs match, including any non-English query. | [issue](https://github.com/nrwl/nx-console/issues/3432) |
+| <img src="https://github.com/talon-one.png?size=40" width="20" height="20" alt="talon-one"> | **Talon.One** Go SDK and talang | No default HTTP timeout in the SDK. Panics in the rule evaluator are not recovered. | [PR](https://github.com/talon-one/talon-one-go-sdk/pull/20) · [PR](https://github.com/talon-one/talang/pull/8) |
+
+For the e-invoicing libraries I tested against the official German validator (KoSIT) and the official XRechnung test suite.
+
 ## Currently working on
 
 - 🔨 **[Vetto](https://github.com/mustafasabahy/vetto)**: pairwise and decision-table test generation, and the first PyPI release.
